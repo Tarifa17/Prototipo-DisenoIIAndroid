@@ -23,7 +23,7 @@ public class AccelerometerMovement : MonoBehaviour
 
             // Remapear según orientación
             float moveX = acc.x;
-            float moveY = -acc.y;
+            float moveY = acc.y;
 
             Vector2 movement = new Vector2(moveX, moveY) * speed;
             rb.linearVelocity = movement;
